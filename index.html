@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV | Michalina Stasiak</title>
+
+  <!-- ================= Tailwind CSS CDN ================= -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- ================= Tailwind Config ================= -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#8B1E5D',        /* Navy Pink */
+            primaryDark: '#6F1749',
+            surface: '#F7F7F9',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- ================= Google Fonts ================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+</head>
+
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <!-- ==================================================
+       NAVBAR (Sticky)
+       ================================================== -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-gray-100">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <span class="font-serif text-xl font-bold text-primary">
+        Michalina Stasiak
+      </span>
+      <ul class="hidden md:flex space-x-8 text-sm font-medium">
+        <li><a href="#cv" class="hover:text-primary transition">CV</a></li>
+        <li><a href="#features" class="hover:text-primary transition">Kompetencje</a></li>
+        <li><a href="#opinie" class="hover:text-primary transition">Opinie</a></li>
+        <li><a href="mailto:Michalina1234@op.pl" class="hover:text-primary transition">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================================================
+         HERO
+         ================================================== -->
+    <section class="text-center py-28 px-6">
+      <p class="uppercase tracking-widest text-sm text-primary mb-4">
+        CV · Marketing · Nowe Media
+      </p>
+
+      <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6">
+        CV
+      </h1>
+
+      <p class="max-w-xl mx-auto text-lg text-gray-600">
+        Ambitna studentka marketingu i nowych mediów, łącząca wiedzę akademicką
+        z praktycznym doświadczeniem.
+      </p>
+
+      <!-- ================= CTA ================= -->
+      <div class="mt-10 flex flex-col sm:flex-row justify-center gap-6">
+
+        <!-- ===== OPCJA A: Soft UI ===== -->
+        <a href="#cv"
+           class="px-10 py-4 rounded-full bg-primary text-white font-medium
+                  shadow-lg shadow-primary/30
+                  hover:bg-primaryDark hover:shadow-xl
+                  focus:outline-none focus-visible:ring-4 focus-visible:ring-primary/40
+                  transition-all">
+          Zobacz CV
+        </a>
+
+        <a href="mailto:Michalina1234@op.pl"
+           class="px-10 py-4 rounded-full bg-gray-100 text-gray-900 font-medium
+                  hover:bg-gray-900 hover:text-white transition-all">
+          Skontaktuj się
+        </a>
+
+        <!-- ===== OPCJA B: Brutalist (A/B test) ===== -->
+        <!--
+        <a href="#cv"
+           class="px-10 py-4 rounded-none border-4 border-primary
+                  text-primary font-semibold uppercase tracking-wide
+                  hover:bg-primary hover:text-white transition">
+          CV
+        </a>
+        -->
+      </div>
+    </section>
+
+    <!-- ==================================================
+         DANE OSOBISTE / CV
+         ================================================== -->
+    <section id="cv" class="bg-surface py-24 px-6">
+      <div class="max-w-5xl mx-auto">
+
+        <h2 class="font-serif text-3xl font-bold mb-12 text-center">
+          Dane osobiste
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 text-gray-700">
+
+          <div>
+            <p><strong>Imię i nazwisko:</strong> Michalina Stasiak</p>
+            <p><strong>Wiek:</strong> 21 lat</p>
+            <p><strong>E-mail:</strong> Michalina1234@op.pl</p>
+            <p><strong>Języki obce:</strong> Język angielski – poziom B2</p>
+          </div>
+
+          <div>
+            <p><strong>Edukacja:</strong></p>
+            <ul class="list-disc ml-5 mt-2 space-y-2">
+              <li>
+                Liceum Ogólnokształcące im. Tadeusza Kościuszki w Turku  
+                (profil lingwistyczno-geograficzny)
+              </li>
+              <li>
+                Uniwersytet Civitas – Stosunki Międzynarodowe  
+                (specjalizacja: marketing, reklama i nowe media)
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="mt-12">
+          <p><strong>Doświadczenie zawodowe:</strong></p>
+          <ul class="list-disc ml-5 mt-4 space-y-2">
+            <li>Praktyki – Promet Glass (specjalista ds. marketingu)</li>
+            <li>Opieka nad dziećmi podczas dmuchanych atrakcji i imprez okolicznościowych</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================================================
+         FEATURES
+         ================================================== -->
+    <section id="features" class="py-24 px-6">
+      <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-16 text-center">
+
+        <article>
+          <div class="text-3xl mb-4 text-primary">📊</div>
+          <h3 class="font-serif text-xl font-semibold mb-2">Marketing & Media</h3>
+          <p class="text-gray-600">
+            Wiedza z zakresu marketingu, reklamy i komunikacji cyfrowej.
+          </p>
+        </article>
+
+        <article>
+          <div class="text-3xl mb-4 text-primary">💡</div>
+          <h3 class="font-serif text-xl font-semibold mb-2">Kreatywność</h3>
+          <p class="text-gray-600">
+            Twórcze podejście do projektów i rozwiązywania problemów.
+          </p>
+        </article>
+
+        <article>
+          <div class="text-3xl mb-4 text-primary">🤝</div>
+          <h3 class="font-serif text-xl font-semibold mb-2">Komunikacja</h3>
+          <p class="text-gray-600">
+            Umiejętność pracy z ludźmi i budowania relacji.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================================================
+         TESTIMONIALS
+         ================================================== -->
+    <section id="opinie" class="bg-surface py-24 px-6">
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="font-serif text-3xl font-bold mb-12">
+          Opinie
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-12 text-left">
+          <blockquote class="p-8 bg-white border rounded-xl shadow-sm">
+            „Zaangażowana, kreatywna i bardzo komunikatywna. Świetnie radzi sobie
+            w projektach marketingowych.”
+            <footer class="mt-4 text-primary font-medium">
+              Opiekun praktyk · Promet Glass
+            </footer>
+          </blockquote>
+
+          <blockquote class="p-8 bg-white border rounded-xl shadow-sm">
+            „Wyróżnia się samodzielnością i odpowiedzialnością.”
+            <footer class="mt-4 text-primary font-medium">
+              Wykładowca · Uniwersytet Civitas
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================================================
+       FOOTER
+       ================================================== -->
+  <footer class="bg-gray-900 text-gray-400 py-10 text-center text-sm">
+    © 2025 · CV – Michalina Stasiak
+  </footer>
+
+</body>
+</html>
